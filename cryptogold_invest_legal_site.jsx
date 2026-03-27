@@ -6,7 +6,7 @@ import { Input } from "@/components/ui/input";
 import { Badge } from "@/components/ui/badge";
 import { ShieldCheck, Bitcoin, Gem, TrendingUp, BookOpen, Mail, ChevronRight, Wallet, AlertTriangle } from "lucide-react";
 
-export default function CryptoGoldInvestLegalSite() {
+export default function index.html() {
   const [email, setEmail] = useState("");
   const [btcUnits, setBtcUnits] = useState(0.05);
   const [goldGrams, setGoldGrams] = useState(10);
